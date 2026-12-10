@@ -17,8 +17,8 @@
 
 ## About Me
 
-🎓 **M.Sc. Data Science** @ TU Hamburg (Current GPA: 1.9)  
-🎓 **B.Tech Computer Science** — 9.2 / 10 CGPA  
+🎓 **M.Sc. Data Science** @ TU Hamburg  
+🎓 **B.Tech Computer Science** @ KIIT
 💼 **2 years as Data Scientist** @ HighRadius (FinTech) — built NLP products & optimized data pipelines  
 ⚡ **Focus:** Real-Time Systems · NLP · Deep Learning · Reinforcement Learning
 
